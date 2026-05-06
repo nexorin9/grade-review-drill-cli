@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+data/
+coverage/
+.vscode/
+.idea/
+*.tmp
+*.temp
+*.pyc
+__pycache__/

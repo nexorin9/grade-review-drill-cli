@@ -1,0 +1,25 @@
+{
+  "name": "grade-review-drill-cli",
+  "version": "1.0.0",
+  "description": "等级评审材料闯关 CLI - 将等级评审材料准备设计为闯关式 CLI 游戏",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["hospital", "grade-review", "cli", "audit"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.0.0",
+    "@types/glob": "^8.1.0"
+  }
+}
